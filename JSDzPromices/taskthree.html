@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href=style.css"">
+</head>
+<body>
+    <div class="filter-form">
+        <select id="category-filter">
+            <option value="">Всі категорії</option>
+        </select>
+        
+        <input type="text" id="search-input" placeholder="Пошук товарів...">
+        
+        <select id="sort-option">
+            <option value="default">За замовчуванням</option>
+            <option value="price-asc">Ціна (від низької)</option>
+            <option value="price-desc">Ціна (від високої)</option>
+            <option value="newest">Спочатку нові</option>
+            <option value="oldest">Спочатку старі</option>
+        </select>
+    </div>
+    
+    <div class="products-container" id="products-container"></div>    
+    <script src = "TaskThree.js"></script>
+</body>
+</html>
